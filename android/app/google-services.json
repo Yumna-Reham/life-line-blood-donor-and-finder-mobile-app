@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049250796584",
+    "project_id": "blood-donor-app-db440",
+    "storage_bucket": "blood-donor-app-db440.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049250796584:android:3a1f5d5efc0cf81ca1111d",
+        "android_client_info": {
+          "package_name": "com.example.lifeline_blood_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmCDvCXxpyanzIML0JiHY_524sUp5EC2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

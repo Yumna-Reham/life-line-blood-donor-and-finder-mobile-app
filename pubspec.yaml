@@ -1,0 +1,35 @@
+name: lifeline_blood_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase Dependencies
+  firebase_core: ^4.8.0
+  firebase_auth: ^6.5.0
+  cloud_firestore: ^6.4.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # Standard version for current SDK
+
+flutter:
+  uses-material-design: true
+
+  # Agar aapne images use karni hain to yahan assets add kijiye ga
+  # assets:
+  #   - assets/images/
